@@ -1,3 +1,5 @@
+import os
+
 import gradio as gr
 import pandas as pd
 
@@ -43,7 +45,10 @@ def run_fake(seed, n, ratio, pop, label):
 
 
 def _read(f):
-    return pd.read_csv(getattr(f, "name", f))
+    path = getattr(f, "name", f)
+    if os.path.getsize(path) > 1_000_000:
+        raise ValueError("A file is larger than 1 MB.")
+    return pd.read_csv(path)
 
 
 def run_upload(prefs_file, caps_file, label):
@@ -118,4 +123,4 @@ with gr.Blocks(title="Internship Allocation Optimizer") as demo:
     cmp_btn.click(compare, [state], [cmp_table, cmp_plot])
 
 if __name__ == "__main__":
-    demo.launch()
+    demo.launch(server_name="0.0.0.0", server_port=int(os.environ.get("PORT", 7860)))
