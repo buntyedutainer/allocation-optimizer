@@ -8,7 +8,6 @@ instead: a smaller problem with a clear question, built in 12 days with at most 
 
 ## Day by day
 | Day | What I built | One thing I learned | A question worth revisiting |
-
 |---|---|---|---|
 
 | 1 | A 4-student example, a greedy method, and a brute-force search for the best assignment | Giving everyone their favourite free project one by one can give a worse total than the best assignment | Why does brute force stop working as groups grow? |
