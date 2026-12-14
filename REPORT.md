@@ -170,13 +170,7 @@ repository's `tests` folder.
   personal data.
 - A real programme needs human review of every allocation. This tool supports a decision and does not make one.
 
-## 8. Use of AI tools
-I built this project with help from an AI assistant (Claude, by Anthropic), which explained ideas and drafted code that I ran in
-Google Colab. I tested the code, compared the app's live results with known answers, and generated the numbers in this report
-directly from my own result files. The report's wording follows what those numbers show. The weights and the rule for choosing a method were
-decisions I made and recorded.
-
-## 9. Conclusion
+## 8. Conclusion
 On made-up data, the optimal method's change in average happiness compared with Greedy was clearly higher (+0.87 points, 95% interval +0.85 to +0.90). For the unhappiest 10% of students, the optimal method changed the average happiness by +0.79 (95% interval +0.68 to +0.90), which was clearly higher than under Greedy. Moving from Greedy to Optimal, about 42% of students gained more than one happiness point and about 28% lost more than one, so the benefit is not shared evenly. The rule written in advance selected Cubed (p=3). On 30 fresh datasets that were not used to choose it, Cubed (p=3) changed the average of the unhappiest 10% by +0.40 (95% interval +0.33 to +0.48) and the average happiness by -0.09 (-0.11 to -0.08), compared with Linear. The conclusion that Linear beats Greedy on average held clearly in 19 of 19 stress-test scenarios. I can't say how these methods would do with real students: the data is made up, the weights are my choices, and I measured only some of the possible definitions of fairness.
 
 ## Reproducibility
